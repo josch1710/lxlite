@@ -19,8 +19,8 @@ subdirectory.
 ## Notes
 
 Other systems that offer **Free Pascal** (*e.g.*, AIX, OS/2, DOS, AmigaOS,
-MorphOS, AROS, Haiku, Solaris, macOS, FreeBSD) are untested, but are likely
-to "just work" or be easily supported.
+MorphOS, AROS, Haiku, Solaris, macOS) are untested, but are likely to "just
+work" (or be easily supported).
 
 ## Cross-compilation
 
